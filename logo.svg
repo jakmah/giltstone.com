@@ -1,19 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" role="img" aria-label="Forrest Peak Capital">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" role="img" aria-label="Giltstone Finance">
   <defs>
-    <linearGradient id="peakGrad" x1="0" x2="0" y1="0" y2="1">
+    <linearGradient id="stoneGrad" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0%" stop-color="#1f4d2b"/>
       <stop offset="100%" stop-color="#0d2615"/>
     </linearGradient>
+    <mask id="gCutout">
+      <rect width="70" height="70" fill="white"/>
+      <path d="M51 25a19 19 0 1 0 0 20V36H38" fill="none" stroke="black"
+            stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+    </mask>
   </defs>
-  <!-- mark: stylized layered peaks -->
-  <g transform="translate(8 10)">
-    <path d="M0 56 L20 22 L36 42 L52 8 L72 56 Z" fill="url(#peakGrad)"/>
-    <path d="M20 56 L36 32 L48 56 Z" fill="#86b890" opacity="0.55"/>
-    <circle cx="58" cy="14" r="3" fill="#f5f0d8"/>
+  <!-- mark: faceted stone with a precise G monogram -->
+  <g transform="translate(7 5)">
+    <path d="M35 0 59 9 70 35 59 61 35 70 11 61 0 35 11 9Z" fill="url(#stoneGrad)"
+          mask="url(#gCutout)"/>
+    <path d="M11 9 35 18 59 9M0 35h70M11 61l24-9 24 9M35 0v18M35 52v18"
+          fill="none" stroke="#86b890" stroke-width="1" opacity="0.45"/>
   </g>
   <!-- wordmark -->
-  <g transform="translate(96 0)" font-family="Georgia, 'Times New Roman', serif" fill="#0d2615">
-    <text x="0" y="38" font-size="26" letter-spacing="-0.5">FORREST PEAK</text>
-    <text x="0" y="62" font-size="11" letter-spacing="6" fill="#1f4d2b">C&#160;A&#160;P&#160;I&#160;T&#160;A&#160;L</text>
+  <g transform="translate(91 0)" font-family="Georgia, 'Times New Roman', serif" fill="#0d2615">
+    <text x="0" y="38" font-size="27" letter-spacing="0.2">GILTSTONE</text>
+    <text x="1" y="62" font-size="11" letter-spacing="6.4" fill="#1f4d2b">F&#160;I&#160;N&#160;A&#160;N&#160;C&#160;E</text>
   </g>
 </svg>
