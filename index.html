@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Giltstone Finance — Proprietary Investments and Strategic Capital</title>
 <meta name="description" content="Giltstone Finance acquires, holds and manages investments and proprietary assets for its own account across selected international markets. It also provides selective corporate financing from its own capital.">
 <meta property="og:title" content="Giltstone Finance">
@@ -10,466 +10,319 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://giltstone.com/">
 <link rel="canonical" href="https://giltstone.com/">
-<link rel="icon" type="image/svg+xml" href="/logo.svg?v=2">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,360;9..144,460;9..144,560&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@80,500;80,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --summit:#0E1A14;      /* deep spruce ground */
-    --slate:#16241C;       /* raised surface */
-    --slate-2:#1C2E24;     /* hairline / card edge */
-    --snow:#F2F0E9;        /* snowfield / paper band (cooler/greener than AI cream) */
-    --snow-dim:#DEDDD2;
-    --lichen:#8BA888;      /* contour line / muted sage */
-    --lichen-dim:#5E7361;
-    --brass:#B8924A;       /* survey benchmark — used with extreme restraint */
-    --mist:#9FB0A6;        /* muted text on dark */
-    --mist-2:#6E7B72;      /* fainter */
-    --ink:#11201A;         /* text on snow */
-    --ink-dim:#4A5A50;
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+img{max-width:100%}
+dl,dd,dt{margin:0}
+.skip{position:absolute;left:-9999px;top:0;z-index:999;padding:10px 16px;background:#fff;color:#000;font-size:.9rem}
+.skip:focus{left:8px;top:8px}
+section[id]{scroll-margin-top:16px}
+:root{--navy:#0a2342;--paper:#fff;--mist:#edf1f6;--steel:#55677c;--line:#c6d0dc;--ink:#16202c;--onnavy:#c9d5e5;
+  --disp:"Newsreader",Georgia,serif;--text:"Public Sans",system-ui,sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:1.03rem;line-height:1.62;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid #5b8fd6;outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding-left:clamp(20px,5vw,60px);padding-right:clamp(20px,5vw,60px)}
+p{margin:0}
 
-    --maxw:1180px;
-    --gut:clamp(20px,5vw,64px);
+.cover{background:var(--navy);color:#fff;display:flex;flex-direction:column;min-height:min(92vh,880px)}
+.cover>.w{width:100%}
+.top{display:flex;justify-content:space-between;align-items:center;gap:14px 32px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
+.top img{height:40px;width:auto;display:block;filter:brightness(0) invert(1)}
+.top ul{display:flex;flex-wrap:wrap;gap:4px 24px;list-style:none;margin:0;padding:0}
+.top nav a{font-size:.88rem;text-decoration:none;color:var(--onnavy);padding:4px 0;border-bottom:1px solid transparent}
+.top nav a:hover{color:#fff;border-bottom-color:#fff}
+.cover-main{margin-top:auto;padding-top:72px;padding-bottom:clamp(28px,4vw,48px)}
+h1{font-family:var(--disp);font-weight:400;font-size:clamp(2.5rem,1.2rem + 4.6vw,5.4rem);line-height:1;letter-spacing:-.022em;margin:0 0 clamp(36px,5vw,64px)}
+h1 span{display:block}
+.profile{display:grid;border-top:1px solid rgba(255,255,255,.35)}
+.profile div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.profile dt{font-size:.85rem;color:var(--onnavy)}
+.profile dd{font-family:var(--disp);font-size:1.4rem;line-height:1.3}
 
-    --f-disp:"Fraunces",Georgia,serif;
-    --f-body:"Spline Sans",system-ui,sans-serif;
-    --f-mono:"Spline Sans Mono",ui-monospace,monospace;
-  }
+.intro{padding:clamp(48px,7vw,96px) 0;border-bottom:1px solid var(--line)}
+.intro .w{display:grid;gap:28px}
+.lede{font-family:var(--disp);font-size:clamp(1.35rem,1.1rem + 1.1vw,1.95rem);line-height:1.32;color:var(--navy);letter-spacing:-.008em}
+.second{color:var(--steel)}
 
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.sec{padding:clamp(56px,8vw,112px) 0}
+.sec.alt{background:var(--mist)}
+h2{font-family:var(--disp);font-weight:400;font-size:clamp(2rem,1.3rem + 2.8vw,3.4rem);line-height:1.06;letter-spacing:-.018em;color:var(--navy);margin:0 0 clamp(28px,4vw,48px)}
+h3{font-family:var(--disp);font-weight:500;font-size:1.32rem;line-height:1.25;color:var(--navy);margin:0 0 8px}
+.lead{max-width:44em;font-size:1.12rem}
+.fine{font-size:.9rem;color:var(--steel);max-width:54em}
 
-  body{
-    margin:0;
-    background:var(--summit);
-    color:var(--mist);
-    font-family:var(--f-body);
-    font-size:clamp(15px,14px + .25vw,17px);
-    line-height:1.65;
-    -webkit-font-smoothing:antialiased;
-    text-rendering:optimizeLegibility;
-  }
+.flow p{break-inside:avoid;margin-bottom:1.1em;max-width:40em}
+.pill{display:grid;gap:28px;margin-top:clamp(36px,5vw,64px)}
+.pill div{border-top:3px solid var(--navy);padding-top:16px}
+.pill dt,.rows dt,.grid2 dt{font-family:var(--disp);font-weight:500;font-size:1.32rem;line-height:1.25;color:var(--navy)}
+.pill dd,.grid2 dd{margin-top:8px;font-size:.98rem}
 
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--gut)}
+.rows{margin-top:clamp(32px,4vw,52px);border-bottom:1px solid var(--line)}
+.rows div{display:grid;gap:4px 40px;padding:20px 0;border-top:1px solid var(--line)}
 
-  /* the datum tag — encodes each section as a contour stratum, in survey notation */
-  .datum{
-    font-family:var(--f-mono);
-    font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
-    color:var(--lichen-dim);
-    display:inline-flex;align-items:center;gap:.6em;margin:0;
-  }
-  .datum::before{content:"";width:26px;height:1px;background:var(--lichen-dim);display:inline-block}
-  .sec-title{
-    font-family:var(--f-disp);font-weight:460;font-optical-sizing:auto;
-    font-size:clamp(1.9rem,1.3rem + 2.4vw,3.1rem);
-    line-height:1.04;letter-spacing:-.015em;margin:.55em 0 0;color:var(--snow);
-  }
+.markets{list-style:none;margin:clamp(36px,5vw,56px) 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:24px 0}
+.markets li{font-family:var(--disp);font-size:clamp(1.2rem,1rem + .9vw,1.6rem);line-height:1.2;color:var(--navy);padding:4px 16px 4px 18px;border-left:1px solid #8fa1b6}
+.markets li.ev{font-style:italic;color:var(--steel)}
 
-  a{color:inherit}
-  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+.split{display:grid;gap:40px}
+.split p+p{margin-top:1.1em}
+.grid2{display:grid;gap:26px 40px}
+.grid2 div{border-top:1px solid var(--line);padding-top:16px}
 
-  .skip{
-    position:absolute;left:-9999px;top:0;
-    background:var(--snow);color:var(--ink);
-    padding:10px 16px;font-family:var(--f-mono);font-size:.8rem;z-index:200;
-  }
-  .skip:focus{left:8px;top:8px}
+.board{background:var(--navy);color:#fff;padding:clamp(26px,3.5vw,40px)}
+.board h3{color:var(--onnavy);font-family:var(--text);font-weight:500;font-size:.9rem;margin-bottom:14px}
+.board ul{list-style:none;margin:22px 0;padding:0;font-family:var(--disp);font-size:clamp(1.4rem,1.1rem + 1vw,1.8rem);line-height:1.3}
+.board .n{font-size:.9rem;color:var(--onnavy)}
+.gov{margin-top:clamp(36px,5vw,60px)}
 
-  /* =================== HEADER =================== */
-  header{
-    position:sticky;top:0;z-index:100;
-    background:rgba(14,26,20,.82);backdrop-filter:blur(10px);
-    border-bottom:1px solid rgba(139,168,136,.14);
-  }
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
-  .brand img{height:30px;width:auto;display:block;filter:brightness(0) invert(1);opacity:.94}
-  .brand .bn{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.24em;color:var(--mist-2);text-transform:uppercase;display:none}
-  @media(min-width:1100px){.brand .bn{display:block}}
+.stats{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(40px,5vw,68px);border-top:2px solid var(--navy);border-bottom:2px solid var(--navy)}
+.stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:24px 16px 24px 0}
+.stats dd{font-family:var(--disp);font-size:clamp(1.9rem,1.3rem + 2vw,3rem);line-height:1;color:var(--navy);letter-spacing:-.02em}
+.stats dt{margin-top:10px;font-size:.88rem;color:var(--steel)}
 
-  nav ul{display:none;list-style:none;margin:0;padding:0;gap:clamp(14px,1.6vw,26px)}
-  nav a{text-decoration:none;color:var(--mist);font-size:.83rem;padding:6px 0;position:relative;white-space:nowrap}
-  nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--brass);transition:right .35s ease}
-  nav a:hover::after,nav a:focus-visible::after{right:0}
-  @media(min-width:1000px){nav ul{display:flex}}
+.thirds{display:grid;gap:28px}
+.thirds p{border-top:1px solid #8fa1b6;padding-top:18px}
 
-  /* =================== HERO =================== */
-  .hero{position:relative;overflow:hidden;border-bottom:1px solid rgba(139,168,136,.14)}
-  .hero-field{position:absolute;inset:0;z-index:0;pointer-events:none}
-  .hero-field svg{width:100%;height:100%;display:block}
-  .contour{fill:none;stroke:var(--lichen);stroke-width:.7;vector-effect:non-scaling-stroke;opacity:.16}
-  .contour.major{opacity:.30;stroke-width:1}
-  .hero-field .bench{fill:var(--brass)}
-  .hero-field .bench-ring{fill:none;stroke:var(--brass);stroke-width:1;opacity:.5}
+.card h3{font-family:var(--text);font-weight:500;font-size:.88rem;color:var(--steel);margin:0 0 6px}
+.card h3:not(:first-child){margin-top:24px}
+.card address{font-style:normal;line-height:1.55}
+.card address strong{display:block;font-family:var(--disp);font-weight:500;font-size:1.5rem;color:var(--navy);margin-bottom:4px}
+.card a{font-family:var(--disp);font-size:1.3rem;color:var(--navy);text-underline-offset:4px;text-decoration-thickness:1px}
 
-  .draw{stroke-dasharray:2200;stroke-dashoffset:2200;animation:draw 2.8s cubic-bezier(.22,.61,.36,1) forwards}
-  @keyframes draw{to{stroke-dashoffset:0}}
-  .bench-grp{opacity:0;animation:fade 1s ease 1.6s forwards}
-  @keyframes fade{to{opacity:1}}
+footer{background:var(--navy);color:#fff;padding:clamp(48px,7vw,88px) 0 36px}
+.tag{font-family:var(--disp);font-size:clamp(1.5rem,1.1rem + 1.6vw,2.4rem);line-height:1.18;letter-spacing:-.012em;max-width:22em;margin-bottom:40px}
+.legal{font-size:.84rem;line-height:1.6;color:var(--onnavy);max-width:66em}
+.fbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:.88rem}
+.fbar div{display:flex;flex-wrap:wrap;gap:8px 24px}
+.fbar span{color:var(--onnavy)}
 
-  .hero-inner{position:relative;z-index:2;padding:clamp(72px,12vh,140px) 0 clamp(56px,9vh,96px)}
-  .hero-grid{display:grid;gap:clamp(28px,5vw,56px)}
-  @media(min-width:920px){.hero-grid{grid-template-columns:1.55fr 1fr;align-items:end}}
+@media(min-width:680px){
+  .profile{grid-template-columns:repeat(3,1fr);column-gap:32px}
+  .profile div{border-bottom:0}
+  .rows div{grid-template-columns:4fr 9fr;align-items:baseline}
+  .grid2{grid-template-columns:1fr 1fr}
+  .markets,.stats{grid-template-columns:repeat(4,1fr)}
+  .stats div+div{padding-left:20px;border-left:1px solid var(--line)}
+  .pill,.thirds{grid-template-columns:repeat(3,1fr);gap:40px}
+}
+@media(max-width:679px){.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(min-width:940px){
+  .intro .w{grid-template-columns:8fr 4fr;column-gap:64px;align-items:end}
+  .flow{columns:2;column-gap:64px}
+  .split{grid-template-columns:5fr 7fr;column-gap:64px}
+  .split.c{grid-template-columns:7fr 5fr}
+}
 
-  .eyebrow{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--brass);margin:0 0 22px}
-  h1.hl{
-    font-family:var(--f-disp);font-weight:360;font-optical-sizing:auto;
-    font-size:clamp(2.7rem,1.6rem + 5.2vw,5.4rem);
-    line-height:.98;letter-spacing:-.02em;color:var(--snow);margin:0;
-  }
-  h1.hl .em{font-style:italic;font-weight:460;color:var(--lichen)}
-  .lede{margin:30px 0 0;max-width:58ch;color:var(--snow-dim);font-size:clamp(1.02rem,.95rem + .35vw,1.18rem);line-height:1.62}
-  .secondary{margin:20px 0 0;max-width:54ch;color:var(--mist);font-size:.96rem;border-left:1px solid var(--lichen-dim);padding-left:18px}
+.top img{height:28px}
+:root{--disp:"Archivo","Arial Narrow",sans-serif;--text:"Source Serif 4",Georgia,serif}
+body{font-size:1.09rem;line-height:1.6}
+.cover{min-height:min(80vh,740px)}
+h1{font-weight:600;letter-spacing:-.022em;word-spacing:.06em;line-height:1;font-size:clamp(2.6rem,1.1rem + 4.9vw,5.7rem)}
+h2{font-weight:600;letter-spacing:-.028em;line-height:1.02}
+h3,.pill dt,.rows dt,.grid2 dt{font-weight:600;font-size:1.22rem;letter-spacing:-.008em}
+.lede{font-family:var(--text);letter-spacing:0;line-height:1.38;font-size:clamp(1.3rem,1.1rem + .9vw,1.75rem)}
+.tag{font-family:var(--text);letter-spacing:0;line-height:1.28;font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem)}
+.profile dd,.markets li,.board ul,.stats dd,.card address strong,.card a{font-weight:500;letter-spacing:-.012em}
+.stats dd{font-weight:600}
+.markets li.ev{font-style:normal}
+.top nav a,.profile dt,.stats dt,.card h3,.board h3,.fbar{font-family:var(--disp);font-weight:500;font-size:.95rem;letter-spacing:.012em}
+.pill dd,.grid2 dd{font-size:1.02rem}
 
-  /* hero side: the summit rendered as an elevation readout — survey instrument */
-  .readout{border:1px solid rgba(139,168,136,.2);border-radius:3px;background:linear-gradient(180deg,rgba(28,46,36,.5),rgba(22,36,28,.2));padding:22px 22px 18px}
-  .readout .rh{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mist-2);margin:0 0 14px;display:flex;justify-content:space-between;align-items:center}
-  .readout .rh .dot{width:6px;height:6px;border-radius:50%;background:var(--brass)}
-  .readout dl{margin:0;display:grid;gap:11px}
-  .readout .row{display:flex;justify-content:space-between;gap:14px;padding-bottom:11px;border-bottom:1px solid rgba(139,168,136,.12)}
-  .readout .row:last-child{border-bottom:0;padding-bottom:0}
-  .readout dt{margin:0;font-size:.86rem;color:var(--mist)}
-  .readout dd{margin:0;font-family:var(--f-mono);font-size:.84rem;color:var(--snow);text-align:right}
+.cover{min-height:0}
+.cover-main{margin-top:0;padding-top:clamp(32px,5vw,72px);padding-bottom:0}
+h1{font-size:clamp(2.3rem,.6rem + 3.05vw,3.3rem);line-height:1.05;margin:0 0 clamp(24px,3vw,36px)}
+.cv{display:grid;gap:18px;padding:clamp(22px,2.6vw,32px) 0;border-top:1px solid rgba(255,255,255,.35)}
+.cover .lede{color:#fff;font-size:clamp(1.2rem,1.05rem + .55vw,1.42rem);line-height:1.36}
+.cover .second{color:var(--onnavy)}
+.profile div{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;padding:13px 0}
+.profile dd{font-size:1.15rem}
+@media(min-width:940px){.cv{grid-template-columns:8fr 4fr;column-gap:64px;align-items:start}}
+@media(min-width:1180px){h1 span{display:inline}}
+h1{font-size:clamp(2.5rem,.5rem + 3.4vw,3.45rem);line-height:1.02}
+.cover .lede{font-size:clamp(1.18rem,1.05rem + .5vw,1.38rem);line-height:1.42}
+.profile dd{font-size:1.2rem}
 
-  /* =================== sections =================== */
-  section{padding:clamp(64px,9vh,116px) 0}
-  .lead{max-width:62ch;color:var(--mist);margin:34px 0 0;font-size:clamp(1rem,.95rem + .25vw,1.12rem)}
-  .lead.on-snow{color:var(--ink-dim)}
-
-  .snowband{background:var(--snow);color:var(--ink)}
-  .snowband .datum{color:var(--lichen-dim)}
-  .snowband .datum::before{background:var(--lichen-dim)}
-  .snowband .sec-title{color:var(--ink)}
-
-  /* Overview statements — survey strata */
-  .strata{margin:48px 0 0;border-top:1px solid rgba(94,115,97,.3)}
-  .stratum{display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,3vw,40px);padding:24px 0;border-bottom:1px solid rgba(94,115,97,.3);align-items:baseline}
-  .stratum .el{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.12em;color:var(--lichen-dim);white-space:nowrap;padding-top:.2em}
-  .stratum p{margin:0;color:var(--ink-dim);max-width:66ch}
-
-  /* trio cards (dark) */
-  .trio{margin-top:48px;display:grid;gap:1px;background:rgba(139,168,136,.16)}
-  @media(min-width:760px){.trio{grid-template-columns:repeat(3,1fr)}}
-  .card{background:var(--summit);padding:30px 26px}
-  .card h3{font-family:var(--f-disp);font-weight:460;font-size:1.22rem;color:var(--snow);margin:0 0 12px;letter-spacing:-.01em}
-  .card p{margin:0;font-size:.94rem;color:var(--mist)}
-  .card .ix{font-family:var(--f-mono);font-size:.66rem;color:var(--lichen-dim);letter-spacing:.18em;display:block;margin-bottom:16px}
-
-  /* approach — seven survey lines */
-  .lines{margin-top:48px;border-top:1px solid rgba(139,168,136,.18)}
-  .line{display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,4vw,48px);padding:26px 0;border-bottom:1px solid rgba(139,168,136,.18);align-items:start;transition:background .3s ease}
-  .line:hover{background:rgba(28,46,36,.4)}
-  @media(min-width:760px){.line{grid-template-columns:15ch 1fr}}
-  .line .lt{font-family:var(--f-disp);font-weight:460;font-size:1.06rem;color:var(--snow)}
-  .line .lc{margin:0;color:var(--mist);font-size:.95rem;max-width:64ch}
-  .line .lc .co{font-family:var(--f-mono);font-size:.66rem;color:var(--lichen-dim);letter-spacing:.16em;display:block;margin-bottom:6px}
-
-  /* geography — ledger of markets */
-  .markets{margin-top:46px;display:grid;gap:1px;background:rgba(74,90,80,.22)}
-  @media(min-width:560px){.markets{grid-template-columns:repeat(2,1fr)}}
-  @media(min-width:900px){.markets{grid-template-columns:repeat(4,1fr)}}
-  .mk{background:var(--snow);padding:22px 20px}
-  .mk .mc{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.14em;color:var(--lichen-dim);display:block;margin-bottom:10px}
-  .mk .mn{font-family:var(--f-disp);font-weight:460;font-size:1.12rem;color:var(--ink);line-height:1.15}
-  .mk.evolve{background:transparent;border:1px dashed rgba(74,90,80,.35)}
-  .mk.evolve .mc{color:var(--ink-dim)}
-  .mk.evolve .mn{color:var(--ink-dim);font-style:italic;font-weight:360}
-  .qualifier{margin:34px 0 0;max-width:76ch;font-size:.86rem;color:var(--ink-dim);line-height:1.6}
-
-  /* activities */
-  .notes{margin:38px 0 0;display:grid;gap:14px;max-width:76ch}
-  .notes p{margin:0;color:var(--mist);font-size:.96rem}
-  .quad{margin-top:46px;display:grid;gap:1px;background:rgba(139,168,136,.16)}
-  @media(min-width:680px){.quad{grid-template-columns:repeat(2,1fr)}}
-  .qd{background:var(--summit);padding:30px 28px}
-  .qd h3{font-family:var(--f-disp);font-weight:460;font-size:1.18rem;color:var(--snow);margin:0 0 10px;letter-spacing:-.01em}
-  .qd p{margin:0;font-size:.94rem;color:var(--mist)}
-
-  /* governance controls (on snow) */
-  .controls{margin-top:46px;display:grid;gap:1px;background:rgba(74,90,80,.22)}
-  @media(min-width:680px){.controls{grid-template-columns:repeat(2,1fr)}}
-  .ctrl{background:var(--snow);padding:28px 26px}
-  .ctrl .cx{font-family:var(--f-mono);font-size:.66rem;color:var(--lichen-dim);letter-spacing:.18em;display:block;margin-bottom:14px}
-  .ctrl h3{font-family:var(--f-disp);font-weight:460;font-size:1.18rem;color:var(--ink);margin:0 0 10px;letter-spacing:-.01em}
-  .ctrl p{margin:0;font-size:.94rem;color:var(--ink-dim)}
-  .board{margin-top:46px;background:var(--snow);border:1px solid rgba(74,90,80,.22);padding:28px 26px}
-  .board .cx{font-family:var(--f-mono);font-size:.66rem;color:var(--lichen-dim);letter-spacing:.18em;display:block;margin-bottom:14px;text-transform:uppercase}
-  .board p{margin:0;font-size:.94rem;color:var(--ink-dim)}
-  .board .directors{list-style:none;margin:14px 0;padding:0;font-family:var(--f-disp);font-size:1.12rem;color:var(--ink)}
-  .board .directors li{margin:4px 0}
-  .board .note{font-size:.86rem}
-
-  .stats{margin:46px 0 0;display:grid;gap:1px;background:rgba(74,90,80,.22);border:1px solid rgba(74,90,80,.22)}
-  @media(min-width:680px){.stats{grid-template-columns:repeat(4,1fr)}}
-  .stat{background:var(--snow);padding:28px 24px}
-  .stat .v{font-family:var(--f-disp);font-weight:360;font-size:clamp(1.8rem,1.3rem + 1.6vw,2.5rem);color:var(--brass);line-height:1;display:block}
-  .stat .l{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim);margin-top:14px;display:block}
-
-  /* firm */
-  .firm-rows{margin-top:44px;display:grid;gap:0}
-  .firm-row{padding:24px 0;border-top:1px solid rgba(139,168,136,.18);max-width:74ch;color:var(--mist);margin:0}
-  .firm-row:last-child{border-bottom:1px solid rgba(139,168,136,.18)}
-
-  /* contact */
-  .contact-grid{margin-top:44px;display:grid;gap:clamp(28px,5vw,56px)}
-  @media(min-width:760px){.contact-grid{grid-template-columns:1.4fr 1fr;align-items:start}}
-  .contact-card{border:1px solid rgba(74,90,80,.25);border-radius:3px;padding:28px 26px;background:linear-gradient(180deg,rgba(14,26,20,.04),transparent)}
-  .contact-card .cl{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-dim);display:block;margin-bottom:8px}
-  .contact-card .addr{font-family:var(--f-disp);font-weight:460;font-size:1.15rem;color:var(--ink);line-height:1.4;margin:0 0 22px}
-  .contact-card a.email{font-family:var(--f-mono);font-size:.96rem;color:#8a6d2f;text-decoration:none;border-bottom:1px solid rgba(138,109,47,.4);padding-bottom:2px}
-  .contact-card a.email:hover{border-bottom-color:#8a6d2f}
-
-  /* =================== FOOTER =================== */
-  footer{background:var(--slate);border-top:1px solid rgba(139,168,136,.18);padding:clamp(56px,8vh,88px) 0 40px}
-  .ftag{font-family:var(--f-disp);font-weight:360;font-size:clamp(1.4rem,1rem + 1.4vw,2rem);color:var(--snow);max-width:24ch;line-height:1.2;letter-spacing:-.01em;margin:0 0 48px}
-  .legal{font-size:.8rem;color:var(--mist-2);line-height:1.65;max-width:88ch;margin:0 0 28px}
-  .fbar{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;padding-top:26px;border-top:1px solid rgba(139,168,136,.16)}
-  .flinks{display:flex;flex-wrap:wrap;gap:10px 22px;font-family:var(--f-mono);font-size:.74rem;letter-spacing:.05em}
-  .flinks a{text-decoration:none;color:var(--mist)}
-  .flinks a:hover{color:var(--brass)}
-  .fmeta{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.14em;color:var(--lichen-dim);text-transform:uppercase}
-
-  @media (prefers-reduced-motion:reduce){
-    .draw{animation:none;stroke-dashoffset:0;stroke-dasharray:none}
-    .bench-grp{animation:none;opacity:1}
-    *{transition:none !important}
-  }
+.board{padding:clamp(28px,5vw,64px)}
+.board ul{font-size:clamp(1.6rem,1.1rem + 2vw,2.7rem);line-height:1.2;margin:0}
+.board h3{margin-bottom:22px}
+.board .n{margin-top:32px;font-size:.76rem;line-height:1.5;opacity:.65}
+.board>p:not(.n){font-size:1.08rem;margin-bottom:20px}
+#contact{background:var(--navy);color:#fff}
+#contact h2,.card address strong,.card a{color:#fff}
+#contact .lead,.card h3{color:var(--onnavy)}
+.card address strong{font-size:clamp(1.5rem,1.2rem + 1vw,2rem)}
+footer{border-top:1px solid rgba(255,255,255,.25)}
+@media(min-width:800px){
+  .board{display:grid;grid-template-columns:5fr 7fr;column-gap:64px;align-items:center}
+  .board h3,.board .n{grid-column:1/-1}
+  .board>p:not(.n){margin-bottom:0}
+}
+@media(min-width:940px){.split.gov{grid-template-columns:1fr}.split.gov .grid2{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 <body>
 <a class="skip" href="#overview">Skip to content</a>
+<div class="cover">
+  <header class="w top"><a href="#top" aria-label="Giltstone Finance — home"><img src="/logo.svg" alt="Giltstone Finance" width="231" height="28"></a><nav aria-label="Primary"><ul>
+<li><a href="#overview">Overview</a></li>
+<li><a href="#approach">Investment Approach</a></li>
+<li><a href="#geography">Geographic Focus</a></li>
+<li><a href="#activities">Activities</a></li>
+<li><a href="#governance">Governance</a></li>
+<li><a href="#firm">Firm</a></li>
+<li><a href="#contact">Contact</a></li>
+    </ul></nav></header>
+  <div class="w cover-main" id="top"><h1><span>Proprietary investments.</span> <span>Long-term perspective.</span></h1><div class="cv"><p class="lede">Giltstone Finance acquires, holds, trades, manages and disposes of investments and other proprietary assets for its own account. We take a selective, disciplined and long-term approach to capital allocation across international markets.</p>
+    <p class="second">We also provide financing from our own capital to selected corporate counterparties as an ancillary treasury activity.</p></div><aside aria-label="Profile"><dl class="profile">
+<div><dt>Incorporation</dt><dd>Cayman Islands</dd></div>
+<div><dt>Focus</dt><dd>International</dd></div>
+<div><dt>Capital</dt><dd>Proprietary</dd></div>
+</dl></aside></div>
+</div>
 
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Giltstone Finance — home">
-      <img src="/logo.svg" alt="Giltstone Finance">
-    </a>
-    <nav aria-label="Primary">
-      <ul>
-        <li><a href="#overview">Overview</a></li>
-        <li><a href="#approach">Investment Approach</a></li>
-        <li><a href="#geography">Geographic Focus</a></li>
-        <li><a href="#activities">Activities</a></li>
-        <li><a href="#governance">Governance</a></li>
-        <li><a href="#firm">Firm</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+<main>
+  
 
-<main id="top">
-
-  <!-- ============ HERO ============ -->
-  <section class="hero" aria-label="Introduction">
-    <div class="hero-field" aria-hidden="true">
-      <!-- Abstract topographic survey field: concentric contours rising toward an
-           off-canvas high point, never resolving into a drawn mountain. The brass
-           benchmark disk marks the converging datum. -->
-      <svg viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" focusable="false">
-        <g>
-          <path class="contour draw" style="animation-delay:0s"   d="M-60 740 C 250 700, 470 660, 660 560 C 850 460, 980 360, 1260 300"/>
-          <path class="contour draw" style="animation-delay:.1s"  d="M-60 690 C 260 650, 480 612, 672 520 C 864 428, 1000 332, 1260 270"/>
-          <path class="contour major draw" style="animation-delay:.2s" d="M-60 636 C 280 600, 500 562, 690 478 C 880 394, 1020 300, 1260 238"/>
-          <path class="contour draw" style="animation-delay:.3s"  d="M-60 578 C 300 544, 520 510, 712 432 C 904 354, 1044 264, 1260 204"/>
-          <path class="contour draw" style="animation-delay:.4s"  d="M-60 516 C 326 486, 544 454, 738 384 C 932 314, 1072 226, 1260 168"/>
-          <path class="contour major draw" style="animation-delay:.5s" d="M-60 450 C 356 424, 572 396, 768 334 C 964 272, 1104 188, 1260 132"/>
-          <path class="contour draw" style="animation-delay:.6s"  d="M-60 380 C 392 358, 606 336, 802 282 C 998 228, 1140 150, 1260 96"/>
-          <path class="contour draw" style="animation-delay:.7s"  d="M-60 306 C 432 290, 644 274, 840 228 C 1036 182, 1182 112, 1260 62"/>
-          <path class="contour major draw" style="animation-delay:.8s" d="M-60 228 C 476 218, 686 208, 882 172 C 1078 136, 1228 76, 1260 30"/>
-        </g>
-        <g class="bench-grp" transform="translate(1040 150)">
-          <circle class="bench-ring" r="22"/>
-          <circle class="bench-ring" r="13"/>
-          <circle class="bench" r="3.5"/>
-        </g>
-      </svg>
+  <section class="sec" id="overview" aria-labelledby="h-overview"><div class="w">
+    <h2 id="h-overview">What we do.</h2>
+    <div class="bd">
+    <div class="flow">
+      <p>Giltstone Finance is a privately capitalised investment company incorporated in the Cayman Islands with an international investment focus.</p>
+      <p>Our principal business is the acquisition, holding, management and disposal of investments and other proprietary assets for our own account. This includes active trading in listed securities and related instruments, using only our own capital.</p>
+      <p>We also undertake ancillary treasury activities, including providing financing from our own capital to selected corporate counterparties.</p>
+      <p>We evaluate selected opportunities across the United States, United Kingdom, European Union, Cayman Islands, United Arab Emirates, Hong Kong and Singapore. Our geographic focus is not exclusive and may evolve as market conditions and investment opportunities develop.</p>
+      <p>We invest selectively and manage capital with a focus on preservation, disciplined risk assessment and long-term value. We do not raise or manage capital for outside investors and do not provide investment management or advisory services to clients.</p>
     </div>
-
-    <div class="wrap hero-inner">
-      <div class="hero-grid">
-        <div>
-          <p class="eyebrow">Giltstone Finance</p>
-          <h1 class="hl">Proprietary investments.<br><span class="em">Long-term perspective.</span></h1>
-          <p class="lede">Giltstone Finance acquires, holds, trades, manages and disposes of investments and other proprietary assets for its own account. We take a selective, disciplined and long-term approach to capital allocation across international markets.</p>
-          <p class="secondary">We also provide financing from our own capital to selected corporate counterparties as an ancillary treasury activity.</p>
-        </div>
-        <aside class="readout" aria-label="Firm profile">
-          <p class="rh"><span>Profile</span><span class="dot" aria-hidden="true"></span></p>
-          <dl>
-            <div class="row"><dt>Incorporation</dt><dd>Cayman Islands</dd></div>
-            <div class="row"><dt>Focus</dt><dd>International</dd></div>
-            <div class="row"><dt>Capital</dt><dd>Proprietary</dd></div>
-          </dl>
-        </aside>
-      </div>
+    <dl class="pill">
+<div><dt>Proprietary capital</dt><dd>We deploy capital from our own balance sheet. We do not operate a fund, accept deposits or manage third-party money.</dd></div>
+<div><dt>Selective approach</dt><dd>We assess each investment individually, considering its structure, underlying economics, risks, jurisdiction and long-term value.</dd></div>
+<div><dt>Long-term perspective</dt><dd>We may hold some investments over extended periods and trade others actively. We monitor their performance and risks.</dd></div>
+</dl>
     </div>
-  </section>
+  </div></section>
 
-  <!-- ============ OVERVIEW ============ -->
-  <section id="overview" class="snowband" aria-labelledby="ov-h">
-    <div class="wrap">
-      <p class="datum">Datum · Overview</p>
-      <h2 class="sec-title" id="ov-h">What we do.</h2>
-
-      <div class="strata">
-        <div class="stratum"><span class="el">01</span><p>Giltstone Finance is a privately capitalised investment company incorporated in the Cayman Islands with an international investment focus.</p></div>
-        <div class="stratum"><span class="el">02</span><p>Our principal business is the acquisition, holding, management and disposal of investments and other proprietary assets for our own account. This includes active trading in listed securities and related instruments, using only our own capital.</p></div>
-        <div class="stratum"><span class="el">03</span><p>We also undertake ancillary treasury activities, including providing financing from our own capital to selected corporate counterparties.</p></div>
-        <div class="stratum"><span class="el">04</span><p>We evaluate selected opportunities across the United States, United Kingdom, European Union, Cayman Islands, United Arab Emirates, Hong Kong and Singapore. Our geographic focus is not exclusive and may evolve as market conditions and investment opportunities develop.</p></div>
-        <div class="stratum"><span class="el">05</span><p>We invest selectively and manage capital with a focus on preservation, disciplined risk assessment and long-term value. We do not raise or manage capital for outside investors and do not provide investment management or advisory services to clients.</p></div>
-      </div>
-
-      <div class="trio">
-        <div class="card"><span class="ix">Principle 01</span><h3>Proprietary capital</h3><p>We deploy capital from our own balance sheet. We do not operate a fund, accept deposits or manage third-party money.</p></div>
-        <div class="card"><span class="ix">Principle 02</span><h3>Selective approach</h3><p>We assess each investment individually, considering its structure, underlying economics, risks, jurisdiction and long-term value.</p></div>
-        <div class="card"><span class="ix">Principle 03</span><h3>Long-term perspective</h3><p>We may hold some investments over extended periods and trade others actively. We monitor their performance and risks.</p></div>
-      </div>
+  <section class="sec alt" id="approach" aria-labelledby="h-approach"><div class="w">
+    <h2 id="h-approach">How we allocate capital.</h2>
+    <div class="bd">
+    <p class="lead">Our activities include acquiring and holding equity interests, debt instruments and other proprietary assets. The form, jurisdiction, structure and duration of each investment depend on its commercial characteristics, risk profile and strategic fit.</p>
+    <dl class="rows">
+<div><dt>Equity investments</dt><dd>Direct or indirect minority and strategic interests in selected businesses and investment structures.</dd></div>
+<div><dt>Debt instruments</dt><dd>Acquisition and holding of corporate debt, notes, receivables and other credit-related assets for our own account.</dd></div>
+<div><dt>Other proprietary assets</dt><dd>Other assets and investment opportunities that meet our internal commercial, legal, compliance and risk criteria.</dd></div>
+<div><dt>Portfolio management</dt><dd>Ongoing monitoring, risk assessment, restructuring, disposal and realisation of proprietary investments.</dd></div>
+<div><dt>Investment horizon</dt><dd>Flexible holding periods, from short-term trading positions to long-term holdings, determined by the characteristics and objectives of each investment.</dd></div>
+<div><dt>Capital source</dt><dd>All investments are made using Giltstone's own capital. We do not pool or manage money for outside investors.</dd></div>
+<div><dt>International scope</dt><dd>We consider investments and transactions across selected international jurisdictions, taking into account local legal requirements, market conditions, currency exposure, counterparty risk and cross-border structuring considerations.</dd></div>
+</dl>
     </div>
-  </section>
+  </div></section>
 
-  <!-- ============ APPROACH ============ -->
-  <section id="approach" aria-labelledby="ap-h">
-    <div class="wrap">
-      <p class="datum">Datum · Investment Approach</p>
-      <h2 class="sec-title" id="ap-h">How we allocate capital.</h2>
-      <p class="lead">Our activities include acquiring and holding equity interests, debt instruments and other proprietary assets. The form, jurisdiction, structure and duration of each investment depend on its commercial characteristics, risk profile and strategic fit.</p>
-
-      <div class="lines">
-        <div class="line"><div class="lt">Equity investments</div><p class="lc"><span class="co">A — Equity</span>Direct or indirect minority and strategic interests in selected businesses and investment structures.</p></div>
-        <div class="line"><div class="lt">Debt instruments</div><p class="lc"><span class="co">B — Credit</span>Acquisition and holding of corporate debt, notes, receivables and other credit-related assets for our own account.</p></div>
-        <div class="line"><div class="lt">Other proprietary assets</div><p class="lc"><span class="co">C — Other</span>Other assets and investment opportunities that meet our internal commercial, legal, compliance and risk criteria.</p></div>
-        <div class="line"><div class="lt">Portfolio management</div><p class="lc"><span class="co">D — Management</span>Ongoing monitoring, risk assessment, restructuring, disposal and realisation of proprietary investments.</p></div>
-        <div class="line"><div class="lt">Investment horizon</div><p class="lc"><span class="co">E — Horizon</span>Flexible holding periods, from short-term trading positions to long-term holdings, determined by the characteristics and objectives of each investment.</p></div>
-        <div class="line"><div class="lt">Capital source</div><p class="lc"><span class="co">F — Source</span>All investments are made using Giltstone's own capital. We do not pool or manage money for outside investors.</p></div>
-        <div class="line"><div class="lt">International scope</div><p class="lc"><span class="co">G — Scope</span>We consider investments and transactions across selected international jurisdictions, taking into account local legal requirements, market conditions, currency exposure, counterparty risk and cross-border structuring considerations.</p></div>
-      </div>
+  <section class="sec" id="geography" aria-labelledby="h-geography"><div class="w">
+    <h2 id="h-geography">Selected international markets.</h2>
+    <div class="bd">
+    <p class="lead">Giltstone Finance evaluates proprietary investment opportunities and selected corporate transactions across established international financial and commercial markets.</p>
+    <ul class="markets">
+      <li>United States</li>
+      <li>United Kingdom</li>
+      <li>European Union</li>
+      <li>Cayman Islands</li>
+      <li>United Arab Emirates</li>
+      <li>Hong Kong</li>
+      <li>Singapore</li>
+      <li class="ev">Selective &amp; evolving</li>
+    </ul>
+    <p class="fine">Our geographic focus is selective and may evolve over time. References to a jurisdiction do not imply that Giltstone maintains an office, branch, licence or regulated presence in that jurisdiction. Each transaction is considered separately and remains subject to applicable legal, regulatory, tax and compliance requirements.</p>
     </div>
-  </section>
+  </div></section>
 
-  <!-- ============ GEOGRAPHY ============ -->
-  <section id="geography" class="snowband" aria-labelledby="ge-h">
-    <div class="wrap">
-      <p class="datum">Datum · Geographic Focus</p>
-      <h2 class="sec-title" id="ge-h">Selected international markets.</h2>
-      <p class="lead on-snow">Giltstone Finance evaluates proprietary investment opportunities and selected corporate transactions across established international financial and commercial markets.</p>
-
-      <div class="markets">
-        <div class="mk"><span class="mc">NA · 01</span><span class="mn">United States</span></div>
-        <div class="mk"><span class="mc">UK · 02</span><span class="mn">United Kingdom</span></div>
-        <div class="mk"><span class="mc">EU · 03</span><span class="mn">European Union</span></div>
-        <div class="mk"><span class="mc">CY · 04</span><span class="mn">Cayman Islands</span></div>
-        <div class="mk"><span class="mc">ME · 05</span><span class="mn">United Arab Emirates</span></div>
-        <div class="mk"><span class="mc">AP · 06</span><span class="mn">Hong Kong</span></div>
-        <div class="mk"><span class="mc">AP · 07</span><span class="mn">Singapore</span></div>
-        <div class="mk evolve"><span class="mc">— · ··</span><span class="mn">Selective &amp; evolving</span></div>
-      </div>
-
-      <p class="qualifier">Our geographic focus is selective and may evolve over time. References to a jurisdiction do not imply that Giltstone maintains an office, branch, licence or regulated presence in that jurisdiction. Each transaction is considered separately and remains subject to applicable legal, regulatory, tax and compliance requirements.</p>
-    </div>
-  </section>
-
-  <!-- ============ ACTIVITIES ============ -->
-  <section id="activities" aria-labelledby="ac-h">
-    <div class="wrap">
-      <p class="datum">Datum · Activities</p>
-      <h2 class="sec-title" id="ac-h">Selective corporate financing.</h2>
-      <div class="notes">
+  <section class="sec alt" id="activities" aria-labelledby="h-activities"><div class="w">
+    <h2 id="h-activities">Selective corporate financing.</h2>
+    <div class="bd">
+    <div class="split">
+      <div>
         <p>As an ancillary part of its proprietary investment and treasury activities, Giltstone provides financing from its own capital to selected corporate counterparties in its geographic focus markets and, where appropriate, in other jurisdictions.</p>
         <p>Financing transactions are considered privately and on a case-by-case basis. Each transaction is subject to the nature and structure of the opportunity, the relevant jurisdictions, satisfactory due diligence, internal approval, contractual agreement and applicable law.</p>
         <p>Giltstone does not provide consumer lending, accept deposits, operate a public lending platform or offer financing services to the general public.</p>
       </div>
-
-      <div class="quad">
-        <div class="qd"><h3>Corporate counterparties only</h3><p>Financing is provided only to selected corporate counterparties and is not available to individuals or retail customers.</p></div>
-        <div class="qd"><h3>Proprietary capital</h3><p>All financing is provided from Giltstone's own capital and not from customer deposits or externally managed investor funds.</p></div>
-        <div class="qd"><h3>Selective transactions</h3><p>Giltstone does not publish standard financing products or maintain an open application programme. Each transaction is assessed individually.</p></div>
-        <div class="qd"><h3>Cross-border assessment</h3><p>Transactions involving multiple jurisdictions are subject to appropriate legal, tax, compliance and regulatory review.</p></div>
-      </div>
+      <dl class="grid2">
+<div><dt>Corporate counterparties only</dt><dd>Financing is provided only to selected corporate counterparties and is not available to individuals or retail customers.</dd></div>
+<div><dt>Proprietary capital</dt><dd>All financing is provided from Giltstone's own capital and not from customer deposits or externally managed investor funds.</dd></div>
+<div><dt>Selective transactions</dt><dd>Giltstone does not publish standard financing products or maintain an open application programme. Each transaction is assessed individually.</dd></div>
+<div><dt>Cross-border assessment</dt><dd>Transactions involving multiple jurisdictions are subject to appropriate legal, tax, compliance and regulatory review.</dd></div>
+</dl>
     </div>
-  </section>
+    </div>
+  </div></section>
 
-  <!-- ============ GOVERNANCE ============ -->
-  <section id="governance" class="snowband" aria-labelledby="gv-h">
-    <div class="wrap">
-      <p class="datum">Datum · Governance</p>
-      <h2 class="sec-title" id="gv-h">Disciplined oversight.</h2>
-      <p class="lead on-snow">Investment and treasury decisions are subject to internal review, legal and commercial assessment, and proportionate compliance controls. We evaluate the nature of each asset, the relevant counterparties, the source and use of funds, jurisdictional considerations and the risks associated with each transaction.</p>
-
+  <section class="sec" id="governance" aria-labelledby="h-governance"><div class="w">
+    <h2 id="h-governance">Disciplined oversight.</h2>
+    <div class="bd">
+    <p class="lead">Investment and treasury decisions are subject to internal review, legal and commercial assessment, and proportionate compliance controls. We evaluate the nature of each asset, the relevant counterparties, the source and use of funds, jurisdictional considerations and the risks associated with each transaction.</p>
+    <div class="split gov">
       <div class="board">
-        <span class="cx">Board of Directors</span>
+        <h3>Board of Directors</h3>
         <p>Giltstone Finance Ltd is managed by its board of directors in the Cayman Islands.</p>
-        <ul class="directors"><li>Neil Gray, Director</li><li>Maxine Wessels, Director</li></ul>
-        <p class="note">The directors are provided by Hawksford Governance Services Cayman Limited.</p>
+        <ul><li>Neil Gray, Director</li><li>Maxine Wessels, Director</li></ul>
+        <p class="n">The directors are provided by Hawksford Governance Services Cayman Limited.</p>
       </div>
+      <dl class="grid2">
+<div><dt>Commercial review</dt><dd>We assess the underlying business, asset, transaction structure, financial position and expected risk-adjusted outcome.</dd></div>
+<div><dt>Counterparty diligence</dt><dd>Relevant counterparties and beneficial owners are subject to proportionate identity, ownership, sanctions and reputational checks.</dd></div>
+<div><dt>Ongoing monitoring</dt><dd>We monitor material investments and exposures throughout the period in which they are held.</dd></div>
+<div><dt>Compliance</dt><dd>AML, KYC, sanctions and other applicable compliance measures are applied according to the nature, jurisdiction and risk of each transaction.</dd></div>
+</dl>
+    </div>
+    <dl class="stats">
+<div><dt>Proprietary Capital</dt><dd>100%</dd></div>
+<div><dt>Investment Focus</dt><dd>Int'l</dd></div>
+<div><dt>Outside Client Assets</dt><dd>None</dd></div>
+<div><dt>Capital Allocation</dt><dd>Selective</dd></div>
+</dl>
+    </div>
+  </div></section>
 
-      <div class="controls">
-        <div class="ctrl"><span class="cx">Control 01</span><h3>Commercial review</h3><p>We assess the underlying business, asset, transaction structure, financial position and expected risk-adjusted outcome.</p></div>
-        <div class="ctrl"><span class="cx">Control 02</span><h3>Counterparty diligence</h3><p>Relevant counterparties and beneficial owners are subject to proportionate identity, ownership, sanctions and reputational checks.</p></div>
-        <div class="ctrl"><span class="cx">Control 03</span><h3>Ongoing monitoring</h3><p>We monitor material investments and exposures throughout the period in which they are held.</p></div>
-        <div class="ctrl"><span class="cx">Control 04</span><h3>Compliance</h3><p>AML, KYC, sanctions and other applicable compliance measures are applied according to the nature, jurisdiction and risk of each transaction.</p></div>
-      </div>
+  <section class="sec alt" id="firm" aria-labelledby="h-firm"><div class="w">
+    <h2 id="h-firm">A privately capitalised firm.</h2>
+    <div class="bd">
+    <div class="thirds">
+      <p>Giltstone Finance is incorporated in the Cayman Islands and invests and manages its own capital across selected international markets. It is a wholly-owned subsidiary of BergStars AG, Zug, Switzerland.</p>
+      <p>Its principal activities are proprietary investment holding, trading and management. It also provides financing from its own capital to selected corporate counterparties as an ancillary treasury activity.</p>
+      <p>The Company does not raise or manage money for outside investors, operate a pooled investment fund or provide investment services to clients.</p>
+    </div>
+    </div>
+  </div></section>
 
-      <div class="stats">
-        <div class="stat"><span class="v">100%</span><span class="l">Proprietary Capital</span></div>
-        <div class="stat"><span class="v">Int'l</span><span class="l">Investment Focus</span></div>
-        <div class="stat"><span class="v">None</span><span class="l">Outside Client Assets</span></div>
-        <div class="stat"><span class="v">Selective</span><span class="l">Capital Allocation</span></div>
+  <section class="sec" id="contact" aria-labelledby="h-contact"><div class="w">
+    <h2 id="h-contact">Get in touch.</h2>
+    <div class="bd">
+    <div class="split c">
+      <p class="lead">For general corporate, investment or counterparty enquiries, contact Giltstone Finance using the details below. The publication of contact information does not constitute an invitation, offer or solicitation concerning any investment, financing or financial service.</p>
+      <div class="card">
+        <h3>Registered office</h3>
+        <address><strong>Giltstone Finance Ltd</strong>Registration no. 442033<br>c/o Hawksford Governance Services Cayman Limited<br>Suite A, 4th Floor, Century Yard, Cricket Square<br>171 Elgin Avenue, George Town, PO Box 677<br>Grand Cayman KY1-9006, Cayman Islands</address>
+        <h3>Enquiries</h3>
+        <a href="mailto:info@giltstone.com">info@giltstone.com</a>
+        <h3>Telephone</h3>
+        <a href="tel:+13459375062">+1 345 937 5062</a>
       </div>
     </div>
-  </section>
-
-  <!-- ============ FIRM ============ -->
-  <section id="firm" aria-labelledby="fm-h">
-    <div class="wrap">
-      <p class="datum">Datum · Firm</p>
-      <h2 class="sec-title" id="fm-h">A privately capitalised firm.</h2>
-      <div class="firm-rows">
-        <p class="firm-row">Giltstone Finance is incorporated in the Cayman Islands and invests and manages its own capital across selected international markets. It is a wholly-owned subsidiary of BergStars AG, Zug, Switzerland.</p>
-        <p class="firm-row">Its principal activities are proprietary investment holding, trading and management. It also provides financing from its own capital to selected corporate counterparties as an ancillary treasury activity.</p>
-        <p class="firm-row">The Company does not raise or manage money for outside investors, operate a pooled investment fund or provide investment services to clients.</p>
-      </div>
     </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section id="contact" class="snowband" aria-labelledby="ct-h">
-    <div class="wrap">
-      <p class="datum">Datum · Contact</p>
-      <h2 class="sec-title" id="ct-h">Get in touch.</h2>
-      <div class="contact-grid">
-        <p class="lead on-snow" style="margin-top:0">For general corporate, investment or counterparty enquiries, contact Giltstone Finance using the details below. The publication of contact information does not constitute an invitation, offer or solicitation concerning any investment, financing or financial service.</p>
-        <div class="contact-card">
-          <span class="cl">Registered office</span>
-          <p class="addr">Giltstone Finance Ltd<br>Registration no. 442033<br>c/o Hawksford Governance Services Cayman Limited<br>Suite A, 4th Floor, Century Yard, Cricket Square<br>171 Elgin Avenue, George Town, PO Box 677<br>Grand Cayman KY1-9006, Cayman Islands</p>
-          <span class="cl">Enquiries</span>
-          <a class="email" href="mailto:info@giltstone.com">info@giltstone.com</a>
-          <span class="cl" style="margin-top:22px">Telephone</span>
-          <a class="email" href="tel:+13459375062">+1 345 937 5062</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  </div></section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="ftag">We invest and manage our own capital with a selective, long-term and international approach.</p>
-    <p class="legal">© 2026 Giltstone Finance Ltd. All rights reserved. Information on this website is provided for general informational purposes only. It does not constitute an offer, invitation, recommendation or solicitation concerning any investment, security, financing or financial service. Giltstone Finance invests solely for its own account and does not manage third-party capital or provide investment services to clients. Any transaction is subject to separate agreement, satisfactory due diligence, internal approval and applicable law.</p>
-    <div class="fbar">
-      <div class="flinks">
-        <a href="/terms.html">Terms of Use</a>
-        <a href="/privacy.html">Privacy Policy</a>
-        <a href="/disclaimer.html">Legal &amp; Disclaimers</a>
-      </div>
-      <span class="fmeta">Cayman Islands · Proprietary Capital</span>
-    </div>
-  </div>
-</footer>
-
+<footer><div class="w">
+  <p class="tag">We invest and manage our own capital with a selective, long-term and international approach.</p>
+  <p class="legal">© 2026 Giltstone Finance Ltd. All rights reserved. Information on this website is provided for general informational purposes only. It does not constitute an offer, invitation, recommendation or solicitation concerning any investment, security, financing or financial service. Giltstone Finance invests solely for its own account and does not manage third-party capital or provide investment services to clients. Any transaction is subject to separate agreement, satisfactory due diligence, internal approval and applicable law.</p>
+  <div class="fbar"><div><a href="/terms.html">Terms of Use</a>
+<a href="/privacy.html">Privacy Policy</a>
+<a href="/disclaimer.html">Legal &amp; Disclaimers</a></div><span>Cayman Islands · Proprietary Capital</span></div>
+</div></footer>
 </body>
 </html>
