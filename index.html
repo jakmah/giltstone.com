@@ -195,6 +195,12 @@
   .ctrl .cx{font-family:var(--f-mono);font-size:.66rem;color:var(--lichen-dim);letter-spacing:.18em;display:block;margin-bottom:14px}
   .ctrl h3{font-family:var(--f-disp);font-weight:460;font-size:1.18rem;color:var(--ink);margin:0 0 10px;letter-spacing:-.01em}
   .ctrl p{margin:0;font-size:.94rem;color:var(--ink-dim)}
+  .board{margin-top:46px;background:var(--snow);border:1px solid rgba(74,90,80,.22);padding:28px 26px}
+  .board .cx{font-family:var(--f-mono);font-size:.66rem;color:var(--lichen-dim);letter-spacing:.18em;display:block;margin-bottom:14px;text-transform:uppercase}
+  .board p{margin:0;font-size:.94rem;color:var(--ink-dim)}
+  .board .directors{list-style:none;margin:14px 0;padding:0;font-family:var(--f-disp);font-size:1.12rem;color:var(--ink)}
+  .board .directors li{margin:4px 0}
+  .board .note{font-size:.86rem}
 
   .stats{margin:46px 0 0;display:grid;gap:1px;background:rgba(74,90,80,.22);border:1px solid rgba(74,90,80,.22)}
   @media(min-width:680px){.stats{grid-template-columns:repeat(4,1fr)}}
@@ -288,7 +294,7 @@
         <div>
           <p class="eyebrow">Giltstone Finance</p>
           <h1 class="hl">Proprietary investments.<br><span class="em">Long-term perspective.</span></h1>
-          <p class="lede">Giltstone Finance acquires, holds, manages and disposes of investments and other proprietary assets for its own account. We take a selective, disciplined and long-term approach to capital allocation across international markets.</p>
+          <p class="lede">Giltstone Finance acquires, holds, trades, manages and disposes of investments and other proprietary assets for its own account. We take a selective, disciplined and long-term approach to capital allocation across international markets.</p>
           <p class="secondary">We also provide financing from our own capital to selected corporate counterparties as an ancillary treasury activity.</p>
         </div>
         <aside class="readout" aria-label="Firm profile">
@@ -311,7 +317,7 @@
 
       <div class="strata">
         <div class="stratum"><span class="el">01</span><p>Giltstone Finance is a privately capitalised investment company incorporated in the Cayman Islands with an international investment focus.</p></div>
-        <div class="stratum"><span class="el">02</span><p>Our principal business is the acquisition, holding, management and disposal of investments and other proprietary assets for our own account.</p></div>
+        <div class="stratum"><span class="el">02</span><p>Our principal business is the acquisition, holding, management and disposal of investments and other proprietary assets for our own account. This includes active trading in listed securities and related instruments, using only our own capital.</p></div>
         <div class="stratum"><span class="el">03</span><p>We also undertake ancillary treasury activities, including providing financing from our own capital to selected corporate counterparties.</p></div>
         <div class="stratum"><span class="el">04</span><p>We evaluate selected opportunities across the United States, United Kingdom, European Union, Cayman Islands, United Arab Emirates, Hong Kong and Singapore. Our geographic focus is not exclusive and may evolve as market conditions and investment opportunities develop.</p></div>
         <div class="stratum"><span class="el">05</span><p>We invest selectively and manage capital with a focus on preservation, disciplined risk assessment and long-term value. We do not raise or manage capital for outside investors and do not provide investment management or advisory services to clients.</p></div>
@@ -320,7 +326,7 @@
       <div class="trio">
         <div class="card"><span class="ix">Principle 01</span><h3>Proprietary capital</h3><p>We deploy capital from our own balance sheet. We do not operate a fund, accept deposits or manage third-party money.</p></div>
         <div class="card"><span class="ix">Principle 02</span><h3>Selective approach</h3><p>We assess each investment individually, considering its structure, underlying economics, risks, jurisdiction and long-term value.</p></div>
-        <div class="card"><span class="ix">Principle 03</span><h3>Long-term ownership</h3><p>We may hold investments over extended periods and actively monitor their performance, risks and strategic development.</p></div>
+        <div class="card"><span class="ix">Principle 03</span><h3>Long-term perspective</h3><p>We may hold some investments over extended periods and trade others actively. We monitor their performance and risks.</p></div>
       </div>
     </div>
   </section>
@@ -337,7 +343,7 @@
         <div class="line"><div class="lt">Debt instruments</div><p class="lc"><span class="co">B — Credit</span>Acquisition and holding of corporate debt, notes, receivables and other credit-related assets for our own account.</p></div>
         <div class="line"><div class="lt">Other proprietary assets</div><p class="lc"><span class="co">C — Other</span>Other assets and investment opportunities that meet our internal commercial, legal, compliance and risk criteria.</p></div>
         <div class="line"><div class="lt">Portfolio management</div><p class="lc"><span class="co">D — Management</span>Ongoing monitoring, risk assessment, restructuring, disposal and realisation of proprietary investments.</p></div>
-        <div class="line"><div class="lt">Investment horizon</div><p class="lc"><span class="co">E — Horizon</span>Flexible holding periods determined by the characteristics and objectives of each investment.</p></div>
+        <div class="line"><div class="lt">Investment horizon</div><p class="lc"><span class="co">E — Horizon</span>Flexible holding periods, from short-term trading positions to long-term holdings, determined by the characteristics and objectives of each investment.</p></div>
         <div class="line"><div class="lt">Capital source</div><p class="lc"><span class="co">F — Source</span>All investments are made using Giltstone's own capital. We do not pool or manage money for outside investors.</p></div>
         <div class="line"><div class="lt">International scope</div><p class="lc"><span class="co">G — Scope</span>We consider investments and transactions across selected international jurisdictions, taking into account local legal requirements, market conditions, currency exposure, counterparty risk and cross-border structuring considerations.</p></div>
       </div>
@@ -393,6 +399,13 @@
       <h2 class="sec-title" id="gv-h">Disciplined oversight.</h2>
       <p class="lead on-snow">Investment and treasury decisions are subject to internal review, legal and commercial assessment, and proportionate compliance controls. We evaluate the nature of each asset, the relevant counterparties, the source and use of funds, jurisdictional considerations and the risks associated with each transaction.</p>
 
+      <div class="board">
+        <span class="cx">Board of Directors</span>
+        <p>Giltstone Finance Ltd is managed by its board of directors in the Cayman Islands.</p>
+        <ul class="directors"><li>Neil Gray, Director</li><li>Maxine Wessels, Director</li></ul>
+        <p class="note">The directors are provided by Hawksford Governance Services Cayman Limited.</p>
+      </div>
+
       <div class="controls">
         <div class="ctrl"><span class="cx">Control 01</span><h3>Commercial review</h3><p>We assess the underlying business, asset, transaction structure, financial position and expected risk-adjusted outcome.</p></div>
         <div class="ctrl"><span class="cx">Control 02</span><h3>Counterparty diligence</h3><p>Relevant counterparties and beneficial owners are subject to proportionate identity, ownership, sanctions and reputational checks.</p></div>
@@ -415,8 +428,8 @@
       <p class="datum">Datum · Firm</p>
       <h2 class="sec-title" id="fm-h">A privately capitalised firm.</h2>
       <div class="firm-rows">
-        <p class="firm-row">Giltstone Finance is incorporated in the Cayman Islands and invests and manages its own capital across selected international markets.</p>
-        <p class="firm-row">Its principal activities are proprietary investment holding and management. It also provides financing from its own capital to selected corporate counterparties as an ancillary treasury activity.</p>
+        <p class="firm-row">Giltstone Finance is incorporated in the Cayman Islands and invests and manages its own capital across selected international markets. It is a wholly-owned subsidiary of BergStars AG, Zug, Switzerland.</p>
+        <p class="firm-row">Its principal activities are proprietary investment holding, trading and management. It also provides financing from its own capital to selected corporate counterparties as an ancillary treasury activity.</p>
         <p class="firm-row">The Company does not raise or manage money for outside investors, operate a pooled investment fund or provide investment services to clients.</p>
       </div>
     </div>
@@ -431,7 +444,7 @@
         <p class="lead on-snow" style="margin-top:0">For general corporate, investment or counterparty enquiries, contact Giltstone Finance using the details below. The publication of contact information does not constitute an invitation, offer or solicitation concerning any investment, financing or financial service.</p>
         <div class="contact-card">
           <span class="cl">Registered office</span>
-          <p class="addr">Giltstone Finance Ltd.<br>George Town, Grand Cayman<br>Cayman Islands</p>
+          <p class="addr">Giltstone Finance Ltd<br>Registration no. 442033<br>c/o Hawksford Governance Services Cayman Limited<br>Suite A, 4th Floor, Century Yard, Cricket Square<br>171 Elgin Avenue, George Town, PO Box 677<br>Grand Cayman KY1-9006, Cayman Islands</p>
           <span class="cl">Enquiries</span>
           <a class="email" href="mailto:info@giltstone.com">info@giltstone.com</a>
           <span class="cl" style="margin-top:22px">Telephone</span>
