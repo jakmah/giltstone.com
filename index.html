@@ -148,6 +148,14 @@ h1{font-size:clamp(2.3rem,.6rem + 3.05vw,3.3rem);line-height:1.05;margin:0 0 cla
 h1{font-size:clamp(2.5rem,.5rem + 3.4vw,3.45rem);line-height:1.02}
 .cover .lede{font-size:clamp(1.18rem,1.05rem + .5vw,1.38rem);line-height:1.42}
 .profile dd{font-size:1.2rem}
+/* hero: full first screen, title large, intro anchored to the fold */
+.cover{min-height:min(100svh,980px)}
+.cover-main{margin-top:auto;display:flex;flex-direction:column;flex:1;padding-top:clamp(40px,8vh,120px);padding-bottom:clamp(36px,6vh,72px)}
+.cover h1{font-size:clamp(2.6rem,1rem + 5.4vw,6.4rem);line-height:.98;letter-spacing:-.025em;margin:0 0 auto}
+.cover h1 span{display:block}
+.cv{margin-top:clamp(48px,9vh,120px)}
+.cover .lede{font-size:clamp(1.2rem,1.02rem + .7vw,1.6rem);line-height:1.4}
+@media(max-width:600px){.cover{min-height:92svh}}
 
 .board{padding:clamp(28px,5vw,64px)}
 .board ul{font-size:clamp(1.6rem,1.1rem + 2vw,2.7rem);line-height:1.2;margin:0}
@@ -180,11 +188,7 @@ footer{border-top:1px solid rgba(255,255,255,.25)}
 <li><a href="#contact">Contact</a></li>
     </ul></nav></header>
   <div class="w cover-main" id="top"><h1><span>Proprietary investments.</span> <span>Long-term perspective.</span></h1><div class="cv"><p class="lede">Giltstone Finance acquires, holds, trades, manages and disposes of investments and other proprietary assets for its own account. We take a selective, disciplined and long-term approach to capital allocation across international markets.</p>
-    <p class="second">We also provide financing from our own capital to selected corporate counterparties as an ancillary treasury activity.</p></div><aside aria-label="Profile"><dl class="profile">
-<div><dt>Incorporation</dt><dd>Cayman Islands</dd></div>
-<div><dt>Focus</dt><dd>International</dd></div>
-<div><dt>Capital</dt><dd>Proprietary</dd></div>
-</dl></aside></div>
+    <p class="second">We also provide financing from our own capital to selected corporate counterparties as an ancillary treasury activity.</p></div></div>
 </div>
 
 <main>
